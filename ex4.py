@@ -3,6 +3,7 @@ from pathlib import Path
 from ultralytics import YOLO
 
 
+
 base_dir = Path(__file__).parent
 
 image_path = base_dir / "ex2-26.png"
