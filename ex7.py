@@ -171,6 +171,7 @@ while True:
         cv2.LINE_AA,
     )
 
+
     if frame_count % 30 == 0:
         print(f"フレーム {frame_count:04d} (約 {frame_count / fps:.1f} 秒時点): 検出={current_frame_helmet_count}, 移動中(赤)={moving_helmet_count} -> {status_text}")
 

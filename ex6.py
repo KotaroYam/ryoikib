@@ -105,6 +105,7 @@ while True:
             # 色の初期値: 緑枠 (BGR: 0, 255, 0)
             box_color = (0, 255, 0)
 
+
             if track_id is not None:
                 # 前フレームに同じIDが存在する場合、移動距離を計算
                 if track_id in prev_centers:
